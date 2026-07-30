@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "orelia:font/gui/example_panel.png",
+      "ascent": 0,
+      "height": 166,
+      "chars": [""]
+    }
+  ]
+}
